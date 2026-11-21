@@ -1,0 +1,57 @@
+{
+  "name": "blyx-avocet",
+  "displayName": "Blyx Avocet",
+  "description": "Plan replenishment after existing reservations and supplier lot sizes.",
+  "version": "0.1.0",
+  "publisher": "RahulChaube",
+  "license": "(MIT OR Apache-2.0)",
+  "icon": "logo.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "keywords": [
+    "blyx",
+    "avocet",
+    "framework"
+  ],
+  "homepage": "https://www.blyx-lang.space/packages/avocet",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-avocet.git",
+    "directory": "editor"
+  },
+  "bugs": {
+    "url": "https://github.com/Rahulchaube1/blyx-avocet/issues"
+  },
+  "extensionDependencies": [
+    "RahulChaube.blyx-language"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets/framework.json"
+      }
+    ],
+    "walkthroughs": [
+      {
+        "id": "avocet.start",
+        "title": "Get started with Avocet",
+        "description": "Plan replenishment after existing reservations and supplier lot sizes.",
+        "steps": [
+          {
+            "id": "run",
+            "title": "Run the Avocet example",
+            "description": "Create an empty .blyx file, insert blyx-avocet-demo and choose **Blyx: Run File**.\n[Open the documentation](https://www.blyx-lang.space/packages/avocet)",
+            "media": {
+              "markdown": "walkthrough.md"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
