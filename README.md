@@ -6,6 +6,9 @@ Plan replenishment after existing reservations and supplier lot sizes. This Blyx
 
 Reservations can exhaust a shelf before a reorder calculation runs. Lot-size rounding must include existing backorders. [Odoo, reordering rules](https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-avocet](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-avocet.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-avocet)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-avocet** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-avocet-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/avocet#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-avocet-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-avocet-starter-0.1.0.zip)
