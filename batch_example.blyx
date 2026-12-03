@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(avocet_batch_header());
+    println!(avocet_batch_record("10.0\t3,4\t8.0\t4.0"));
+    println!(avocet_batch_record("2.0\t5\t4.0\t3.0"));
+}
